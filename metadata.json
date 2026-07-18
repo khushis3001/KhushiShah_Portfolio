@@ -1,0 +1,6 @@
+{
+  "name": "Khushi Shah - Portfolio",
+  "description": "An interactive, glassmorphic portfolio for Khushi Shah, a Computer Science student at Maharaja Sayajirao University of Baroda, featuring fluid scrolling, navbar shrink transitions, and custom typing typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
